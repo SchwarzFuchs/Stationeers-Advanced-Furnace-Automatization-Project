@@ -33,19 +33,19 @@ push 99998
 push 20020
 push -787796599 #inconel
 push 602
-push 99998
+push 898
 push 23520
-push 156348098 #waspaloy
+push 156348098 #waspaloy #min T increased to prevent pollutant and N2O liquification
 push 440
 push 798
 push 50050
 push -1897868623 #stellite
 push 1802
-push 99998
+push 2498
 push 10020
 push 412924554 #astroloy
 push 1002
-push 99998
+push 1998
 push 30020
 push 1579842814 #hasteloy
 push 952
